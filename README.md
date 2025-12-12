@@ -1,0 +1,1 @@
+# tricount-discord-helper
